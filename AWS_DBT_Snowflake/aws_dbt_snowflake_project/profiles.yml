@@ -1,0 +1,13 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: HDDCDPL-VZ78772
+      database: AIRBNB
+      password: Sakshi@3678081
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: SAKSHI3678081
+      warehouse: COMPUTE_WH
+  target: dev
